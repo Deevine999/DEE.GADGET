@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DEE GADGETS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- SwiperJS CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"
+    />
+  </head>
+  <body class="bg-gray-100">
+    <!-- Navbar -->
+    <nav class="bg-indigo-900 shadow-md fixed w-full top-0 left-0 text-gray-200 z-50">
+      <div class="flex justify-between items-center px-6 py-4">
+        <!-- Logo -->
+        <h1 class="text-3xl font-bold">DEE GADGETS</h1>
+
+        <!-- Hamburger button -->
+        <button
+          id="menu-btn"
+          aria-label="Toggle Menu"
+          class="relative w-8 h-8 flex flex-col justify-between items-center md:hidden group"
+        >
+          <span
+            class="block w-8 h-1 bg-white rounded transform transition duration-300 ease-in-out group-[.open]:rotate-45 group-[.open]:translate-y-3"
+          ></span>
+          <span
+            class="block w-8 h-1 bg-white rounded transition duration-300 ease-in-out group-[.open]:opacity-0"
+          ></span>
+          <span
+            class="block w-8 h-1 bg-white rounded transform transition duration-300 ease-in-out group-[.open]:-rotate-45 group-[.open]:-translate-y-3"
+          ></span>
+        </button>
+
+        <!-- Menu (desktop) -->
+        <ul class="hidden md:flex space-x-6 font-medium">
+          <li><a href="#Home" class="hover:text-blue-500">Home</a></li>
+          <li><a href="#About" class="hover:text-blue-500">About</a></li>
+          <li><a href="./index1.html" class="hover:text-blue-500">Services</a></li>
+          <li><a href="#Contact" class="hover:text-blue-500">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Mobile menu -->
+      <div
+        id="menu"
+        class="hidden md:hidden px-6 pb-4 transition-all duration-300 ease-in-out"
+      >
+        <ul class="flex flex-col space-y-4 font-medium">
+          <li><a href="#Home" class="hover:text-blue-500">Home</a></li>
+          <li><a href="#About" class="hover:text-blue-500">About</a></li>
+          <li><a href="./index1.html" class="hover:text-blue-500">Services</a></li>
+          <li><a href="#Contact" class="hover:text-blue-500">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("menu");
+
+      btn.addEventListener("click", () => {
+        btn.classList.toggle("open");
+        menu.classList.toggle("hidden");
+      });
+    </script>
+
+    <!-- SECTION 1 -->
+    <div id="Home" class="pt-20 px-6 pb-20">
+      <h2 class="text-3xl font-bold pt-16">
+        <span class="text-blue-900">DEE GADGETS</span>: Your Ultimate Tech
+        Destination
+      </h2>
+      <p class="mt-4 text-gray-700 mb-8">
+        Innovating your everyday with cutting-edge electronics and seamless
+        experiences.
+      </p>
+      <a class="bg-indigo-500 p-3 rounded-xl font-medium text-white" href="./cart.html">Shop Now</a>
+      <a class="p-3 rounded-xl font-medium border border-indigo-500 ml-4" href="#About"
+        >Learn More</a
+      >
+    </div>
+
+    <!-- SECTION 2 -->
+    <div id="About" class="pt-12 bg-indigo-500 px-12 text-white">
+      <h1 class="font-bold text-2xl">
+        Discover the Latest in cutting-edge electronics
+      </h1>
+      <p class="pt-8 font-medium">
+        Explore our curated collection of smartphones, laptops, wireless
+        earbuds, and smart accessories. Featuring top brands and the newest
+        models designed to keep you connected, productive, and entertained.
+        Whether you’re a tech enthusiast or looking for everyday essentials, DEE
+        GADGETS has you covered.
+      </p>
+    </div>
+
+    <!-- SECTION 3 -->
+    <section class="pt-12 pb-16 bg-indigo-500 text-white">
+      <div class="text-center mb-10 px-4">
+        <h2 class="text-3xl md:text-4xl font-bold mb-2">Our Products</h2>
+        <p class="text-base md:text-lg opacity-80">
+          Discover our latest tech collection — designed to keep you connected,
+          stylish, and ahead of the curve.
+        </p>
+      </div>
+
+      <div class="flex justify-center">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <img src="./img/iphone-removebg-preview.png" alt="iPhone"
+            class="w-32 md:w-40 rounded-2xl shadow-lg hover:scale-105 transition duration-300 ease-in-out" />
+          <img src="./img/laptop-removebg-preview.png" alt="Laptop"
+            class="w-32 md:w-40 rounded-2xl shadow-lg hover:scale-105 transition duration-300 ease-in-out" />
+          <img src="./img/watch-removebg-preview.png" alt="Watch"
+            class="w-28 md:w-36 rounded-2xl shadow-lg hover:scale-105 transition duration-300 ease-in-out" />
+          <img src="./img/earpod-removebg-preview.png" alt="Earpod"
+            class="w-28 md:w-36 rounded-2xl shadow-lg hover:scale-105 transition duration-300 ease-in-out" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 -->
+    <div class="bg-indigo-900 p-6 text-center">
+      <h1 class="font-bold text-2xl text-white">
+        Why Shop with <span class="text-indigo-500">DEE GADGETS?</span>
+      </h1>
+
+      <div class="grid gap-6 mt-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="bg-indigo-500 p-4 rounded-2xl shadow-lg text-white">
+          <h2 class="font-bold text-xl">Trusted Quality</h2>
+          <p class="pt-2 font-medium">
+            Every device undergoes strict quality checks to ensure peak
+            performance and durability.
+          </p>
+        </div>
+        <div class="bg-indigo-500 p-4 rounded-2xl shadow-lg text-white">
+          <h2 class="font-bold text-xl">Competitive Price</h2>
+          <p class="pt-2 font-medium">
+            Get the best deals on premium gadgets without compromising on
+            quality.
+          </p>
+        </div>
+        <div class="bg-indigo-500 p-4 rounded-2xl shadow-lg text-white">
+          <h2 class="font-bold text-xl">Hassle-Free Shopping</h2>
+          <p class="pt-2 font-medium">
+            Easy navigation, secure checkout, and fast shipping right to your
+            doorstep.
+          </p>
+        </div>
+        <div class="bg-indigo-500 p-4 rounded-2xl shadow-lg text-white">
+          <h2 class="font-bold text-xl">Dedicated Support</h2>
+          <p class="pt-2 font-medium">
+            Our expert team is ready to assist you with product advice and
+            after-sales service.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 5 -->
+    <div id="Services" class="bg-white p-12">
+      <div class="bg-indigo-500 p-6 rounded-2xl text-center shadow-lg">
+        <h1 class="font-bold text-white text-2xl mb-8">
+          Featured Products:
+          <span class="text-indigo-200">Innovation Meets Affordability</span>
+        </h1>
+
+        <!-- Swiper Container -->
+        <div class="swiper mySwiper sm:hidden">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide bg-indigo-600 p-6 rounded-xl shadow-md">
+              <img src="./img/iph-removebg-preview.png" alt="Phone"
+                class="mx-auto h-32 object-contain" />
+              <h2 class="font-semibold text-xl text-white mt-4">Phones</h2>
+              <p class="text-white font-medium mt-2 text-sm">
+                Latest flagship models with stunning displays, powerful cameras,
+                and long-lasting batteries.
+              </p>
+            </div>
+            <div class="swiper-slide bg-indigo-600 p-6 rounded-xl shadow-md">
+              <img src="./img/laptop-removebg-preview.png" alt="Laptop"
+                class="mx-auto h-32 object-contain" />
+              <h2 class="font-semibold text-xl text-white mt-4">Laptops</h2>
+              <p class="text-white font-medium mt-2 text-sm">
+                From ultra-portable notebooks to high-performance rigs, find
+                your perfect match for work or play.
+              </p>
+            </div>
+            <div class="swiper-slide bg-indigo-600 p-6 rounded-xl shadow-md">
+              <img src="./img/headset-removebg-preview.png" alt="Earpods"
+                class="mx-auto h-32 object-contain" />
+              <h2 class="font-semibold text-xl text-white mt-4">Earpods</h2>
+              <p class="text-white font-medium mt-2 text-sm">
+                Experience crystal-clear sound and immersive audio with wireless
+                earbuds and noise-cancelling headphones.
+              </p>
+            </div>
+            <div class="swiper-slide bg-indigo-600 p-6 rounded-xl shadow-md">
+              <img src="./img/accessories-removebg-preview.png" alt="Accessories"
+                class="mx-auto h-32 object-contain" />
+              <h2 class="font-semibold text-xl text-white mt-4">Accessories</h2>
+              <p class="text-white font-medium mt-2 text-sm">
+                Complete your lifestyle with chargers, cases, smartwatches, and
+                more to enhance your devices.
+              </p>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button-next text-white"></div>
+          <div class="swiper-button-prev text-white"></div>
+        </div>
+
+        <!-- Grid for larger screens -->
+        <div class="hidden sm:grid gap-8 sm:grid-cols-2 lg:grid-cols-4 mt-8">
+          <div class="bg-indigo-600 p-4 rounded-xl shadow-md">
+            <img src="./img/iph-removebg-preview.png" alt="Phone"
+              class="mx-auto h-32 object-contain" />
+            <h2 class="font-semibold text-xl text-white mt-4">Phones</h2>
+            <p class="text-white font-medium mt-2 text-sm">
+              Latest flagship models with stunning displays, powerful cameras,
+              and long-lasting batteries.
+            </p>
+          </div>
+          <div class="bg-indigo-600 p-4 rounded-xl shadow-md">
+            <img src="./img/laptop-removebg-preview.png" alt="Laptop"
+              class="mx-auto h-32 object-contain" />
+            <h2 class="font-semibold text-xl text-white mt-4">Laptops</h2>
+            <p class="text-white font-medium mt-2 text-sm">
+              From ultra-portable notebooks to high-performance rigs, find your
+              perfect match for work or play.
+            </p>
+          </div>
+          <div class="bg-indigo-600 p-4 rounded-xl shadow-md">
+            <img src="./img/headset-removebg-preview.png" alt="Earpods"
+              class="mx-auto h-32 object-contain" />
+            <h2 class="font-semibold text-xl text-white mt-4">Earpods</h2>
+            <p class="text-white font-medium mt-2 text-sm">
+              Experience crystal-clear sound and immersive audio with wireless
+              earbuds and noise-cancelling headphones.
+            </p>
+          </div>
+          <div class="bg-indigo-600 p-4 rounded-xl shadow-md">
+            <img src="./img/accessories-removebg-preview.png" alt="Accessories"
+              class="mx-auto h-32 object-contain" />
+            <h2 class="font-semibold text-xl text-white mt-4">Accessories</h2>
+            <p class="text-white font-medium mt-2 text-sm">
+              Complete your lifestyle with chargers, cases, smartwatches, and
+              more to enhance your devices.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="bg-indigo-500">
+      <h1 class="text-white font-bold text-2xl text-center pt-8">
+        Join the <span class="text-indigo-900">DEE GADGETS</span> Family Today
+      </h1>
+
+      <div id="Contact">
+        <form
+          class="p-6 text-center"
+          action="https://formspree.io/f/manojzok"
+          method="POST"
+        >
+          <h1 class="font-bold text-4xl text-white mb-6">Contact Us</h1>
+          <input
+            class="w-full md:w-1/2 border-2 border-white rounded-lg p-4 text-center font-medium focus:outline-none focus:ring-2 focus:ring-indigo-300 transition"
+            type="email"
+            name="email"
+            aria-label="Email"
+            placeholder="Enter your email"
+            required
+          />
+          <br />
+          <textarea
+            class="w-full md:w-1/2 border-2 border-white rounded-lg p-4 text-center font-medium mt-6 focus:outline-none focus:ring-2 focus:ring-indigo-300 transition"
+            name="message"
+            aria-label="Message"
+            placeholder="Leave a message"
+            rows="4"
+            required
+          ></textarea>
+          <br />
+          <button
+            class="bg-indigo-900 text-white px-10 py-3 mt-6 rounded-lg shadow-md hover:bg-indigo-800 transition"
+            type="submit"
+          >
+            Send
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- SwiperJS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 1,
+        spaceBetween: 20,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
+  </body>
+</html>
